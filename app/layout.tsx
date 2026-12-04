@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next"
 import { Inter, Playfair_Display } from "next/font/google"
+import { GoogleTagManager } from "@next/third-parties/google"
 import { Analytics } from "@vercel/analytics/next"
 import { Navbar } from "@/components/navbar"
 import { Loader } from "@/components/loader"
@@ -64,6 +65,7 @@ export default function RootLayout({
         <script dangerouslySetInnerHTML={{ __html: INTRO_SCRIPT }} />
       </head>
       <body className="font-sans antialiased bg-black text-white md:cursor-none">
+        <GoogleTagManager gtmId="GTM-PTHVF8DL" />
         <SmoothScrollProvider>
           <Loader />
           <CustomCursor />

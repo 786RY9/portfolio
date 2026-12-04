@@ -16,6 +16,7 @@ const SOCIALS = [
 const NAV_LINKS = [
   { label: "Blog", href: "/blog" },
   { label: "Learning Log", href: "/learnings" },
+  { label: "Privacy", href: "/privacy" },
   { label: "Services", href: "/#services" },
 ]
 
